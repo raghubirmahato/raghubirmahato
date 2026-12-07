@@ -48,27 +48,7 @@ how I build and harden the web apps themselves.
 
 <img src="https://raw.githubusercontent.com/raghubirmahato/raghubirmahato/master/matrix-divider-3.svg" width="900" alt="" />
 
-## 🛠️ HackDev Toolkit — Security
 
-<div align="center">
-
-| Tool | Category | What it does |
-|---|---|---|
-|  [HackDev-PortScanner](https://github.com/raghubirmahato/HackDev-PortScanner) | `Network Recon` | Async TCP/UDP port scanner, banner grabbing, service fingerprinting |
-|  [HackDev-SubEnum](https://github.com/raghubirmahato/HackDev-SubEnum) | `Recon` | Passive + active subdomain enumeration, takeover detection |
-|  [HackDev-WebScan](https://github.com/raghubirmahato/HackDev-WebScan) | `Web AppSec` | XSS, SQLi, SSTI, open-redirect & header vulnerability scanner |
-|  [HackDev-DirBuster](https://github.com/raghubirmahato/HackDev-DirBuster) | `Web AppSec` | Concurrent directory/file brute-forcer with smart filtering |
-|  [HackDev-PassAudit](https://github.com/raghubirmahato/HackDev-PassAudit) | `Credential Security` | Password strength auditor, hash identifier & cracker |
-|  [HackDev-PhishGuard](https://github.com/raghubirmahato/HackDev-PhishGuard) | `Threat Detection` | Heuristic + ML phishing URL detector |
-|  [HackDev-LogSentinel](https://github.com/raghubirmahato/HackDev-LogSentinel) | `Blue Team` | ML-based log anomaly & intrusion detector |
-|  [HackDev-NetSniff](https://github.com/raghubirmahato/HackDev-NetSniff) | `Network Analysis` | Live packet sniffer & traffic analyzer |
-|  [HackDev-CVEWatch](https://github.com/raghubirmahato/HackDev-CVEWatch) | `Threat Intel` | CVE feed monitor with EPSS/KEV-aware alerting |
-|  [HackDev-Vault](https://github.com/raghubirmahato/HackDev-Vault) | `Cryptography` | Encrypted CLI password manager (AES-256-GCM) |
-|  [HackDev-Password-Cracker](https://github.com/raghubirmahato/HackDev-Password-Cracker) | `Credential Security` | Multi-threaded RAR/ZIP/7Z password cracker with hardware acceleration & smart hint engine |
-|  [HackDev_AI](https://github.com/raghubirmahato/HackDev_AI) | `AI Security` | Enterprise AI-assisted vulnerability scanner |
-|  [HackDev-LeakGuard](https://github.com/raghubirmahato/HackDev-LeakGuard) | `Browser Extension` | Chrome extension warning of breached/leaked passwords on login/signup/reset pages |
-
-</div>
 
 <img src="https://raw.githubusercontent.com/raghubirmahato/raghubirmahato/master/matrix-divider-1.svg" width="900" alt="" />
 
