@@ -49,9 +49,6 @@ how I build and harden the web apps themselves.
 <img src="https://raw.githubusercontent.com/raghubirmahato/raghubirmahato/master/matrix-divider-3.svg" width="900" alt="" />
 
 
-
-<img src="https://raw.githubusercontent.com/raghubirmahato/raghubirmahato/master/matrix-divider-1.svg" width="900" alt="" />
-
 ##  Web Development
 
 <div align="center">
@@ -71,7 +68,7 @@ how I build and harden the web apps themselves.
 <img src="https://raw.githubusercontent.com/raghubirmahato/raghubirmahato/master/stats-card.svg" width="460"/>
 <img src="https://raw.githubusercontent.com/raghubirmahato/raghubirmahato/master/streak-stats.svg" width="460"/>
 
-<img src="https://raw.githubusercontent.com/raghubirmahato/raghubirmahato/master/top-langs.svg" width="370"/>
+
 
 </div>
 
