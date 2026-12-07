@@ -72,11 +72,10 @@ how I build and harden the web apps themselves.
 
 </div>
 
-<img src="https://raw.githubusercontent.com/raghubirmahato/raghubirmahato/master/matrix-divider-3.svg" width="900" alt="" />
 
 
 
-**HackDev** — open-source security tooling, built in public. ⭐ Star a repo, open an issue, or send a PR.
+            **HackDev** — open-source security tooling, built in public. ⭐ Star a repo, open an issue, or send a PR.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d9ff,50:d11aff,100:7c1fa8&height=100&section=footer" width="800"/>
 
