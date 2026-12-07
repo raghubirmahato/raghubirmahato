@@ -74,20 +74,7 @@ how I build and harden the web apps themselves.
 
 <img src="https://raw.githubusercontent.com/raghubirmahato/raghubirmahato/master/matrix-divider-3.svg" width="900" alt="" />
 
-## 🐍 Contribution Snake
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raghubirmahato/raghubirmahato/output/github-snake-dark.svg" />
-  <img alt="github contribution snake" src="https://raw.githubusercontent.com/raghubirmahato/raghubirmahato/output/github-snake.svg" width="800" />
-</picture>
-
-</div>
-
-<img src="https://raw.githubusercontent.com/raghubirmahato/raghubirmahato/master/matrix-divider-1.svg" width="900" alt="" />
-
-<div align="center">
 
 **HackDev** — open-source security tooling, built in public. ⭐ Star a repo, open an issue, or send a PR.
 
